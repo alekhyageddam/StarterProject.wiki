@@ -1,6 +1,6 @@
 BNav uses the android.sensors package to gather orientation data
 
-#Global Variables
+# Global Variables
 * static SensorManager _sensorManager;
 * * access sensor information
 * Sensor _accelerometer;
