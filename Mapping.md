@@ -23,6 +23,10 @@ BNav uses the [Esri API for Android](https://developers.arcgis.com/android/) for
 * * sets the end location
 * void mapClicked(Point location) [DEPRECATED]
 * * draws point on map where map is clicked
+# References
+* [MapView](https://developers.arcgis.com/android/latest/api-reference/reference/com/esri/arcgisruntime/mapping/view/MapView.html)
+* [Adding a layer to a basemap](https://developers.arcgis.com/android/latest/sample-code/arcgis-tiled-layer-url.htm)
+
 
 
 
