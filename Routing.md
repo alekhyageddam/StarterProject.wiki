@@ -1,3 +1,4 @@
+BNav uses the [Esri API for Android](https://developers.arcgis.com/android/) for its Mapping and Routing services
 # Global Variables
 * ArrayList<DirectionManeuver> _directions 
 * * a list of directions containing fragmented routing information
