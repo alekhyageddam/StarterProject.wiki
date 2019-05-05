@@ -22,5 +22,5 @@ BNav uses the android.sensors package to gather orientation data
 * * convert radians to degrees (0,360]
 * void onSensorChanged(SensorEvent event)
 * * reading orientation data and stores heading
-
-
+# References
+* [Sensor Manager](https://developer.android.com/reference/android/hardware/SensorManager)
